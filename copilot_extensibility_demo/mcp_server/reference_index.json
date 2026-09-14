@@ -1,0 +1,42 @@
+[
+  {
+    "id": "sv-rtl-quickref",
+    "title": "SystemVerilog RTL Quick Reference",
+    "domain": "hardware-dev-language",
+    "tags": ["systemverilog", "rtl", "fsm", "ecc", "controller"],
+    "path": "../reference_corpus/hardware_dev_languages/systemverilog_quickref.md",
+    "summary": "SystemVerilog constructs, ECC pipeline pattern, and design checks for memory controllers."
+  },
+  {
+    "id": "uvm-sequences-flash",
+    "title": "UVM Verification Sequence Guide",
+    "domain": "hardware-dev-language",
+    "tags": ["uvm", "verification", "sequence", "scoreboard", "flash"],
+    "path": "../reference_corpus/hardware_dev_languages/uvm_sequences_guide.md",
+    "summary": "UVM sequence layering and scoreboard expectations for flash interface verification."
+  },
+  {
+    "id": "cadence-innovus-tcl",
+    "title": "Cadence Innovus TCL DSL Notes",
+    "domain": "dsl",
+    "tags": ["cadence", "innovus", "tcl", "pnr", "timing"],
+    "path": "../reference_corpus/dsl/cadence_tcl_innovus.md",
+    "summary": "Innovus TCL flow skeleton and command patterns for timing and constraints."
+  },
+  {
+    "id": "cadence-sdc-memory",
+    "title": "SDC Constraint DSL Notes",
+    "domain": "dsl",
+    "tags": ["cadence", "sdc", "timing", "constraints", "cdc"],
+    "path": "../reference_corpus/dsl/cadence_sdc_constraints.md",
+    "summary": "Clock, timing exception, and validation patterns for high-speed memory interfaces."
+  },
+  {
+    "id": "nand-reliability-concepts",
+    "title": "NAND Timing and Reliability Concepts",
+    "domain": "process",
+    "tags": ["nand", "reliability", "ecc", "retention", "endurance"],
+    "path": "../reference_corpus/process/nand_timing_and_reliability.md",
+    "summary": "Timing terms and reliability concepts for NAND R&D workstreams."
+  }
+]
