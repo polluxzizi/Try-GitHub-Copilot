@@ -11,15 +11,15 @@ This demo provides three complete context-augmentation workflows for hardware/DS
   3. Agent Skill that orchestrates the same MCP tools
 
 ## Directory Layout
-- `/home/runner/work/Try-GitHub-Copilot/Try-GitHub-Copilot/copilot_extensibility_demo/reference_corpus`
+- `copilot_extensibility_demo/reference_corpus`
   - Shared hardware/DSL/process manuals
-- `/home/runner/work/Try-GitHub-Copilot/Try-GitHub-Copilot/copilot_extensibility_demo/mcp_server`
+- `copilot_extensibility_demo/mcp_server`
   - Offline MCP server and reference index
-- `/home/runner/work/Try-GitHub-Copilot/Try-GitHub-Copilot/copilot_extensibility_demo/workflow1_agent_skill_with_references`
+- `copilot_extensibility_demo/workflow1_agent_skill_with_references`
   - Skill + local `references/` progressive disclosure assets
-- `/home/runner/work/Try-GitHub-Copilot/Try-GitHub-Copilot/copilot_extensibility_demo/workflow2_custom_agent_via_mcp`
+- `copilot_extensibility_demo/workflow2_custom_agent_via_mcp`
   - Custom Agent workflow definition + MCP server config
-- `/home/runner/work/Try-GitHub-Copilot/Try-GitHub-Copilot/copilot_extensibility_demo/workflow3_agent_skill_via_mcp`
+- `copilot_extensibility_demo/workflow3_agent_skill_via_mcp`
   - Skill workflow that orchestrates MCP calls
 
 ## Workflow 1: Agent Skill with References Folder
@@ -63,7 +63,7 @@ Path: `mcp_server/server.py`
 ## End-to-End Validation
 1. Start/validate server:
    ```bash
-   python /home/runner/work/Try-GitHub-Copilot/Try-GitHub-Copilot/copilot_extensibility_demo/mcp_server/smoke_test.py
+   python copilot_extensibility_demo/mcp_server/smoke_test.py
    ```
 2. Trigger Workflow 1 skill with a SystemVerilog/UVM/Cadence prompt.
 3. Trigger Workflow 2 custom agent with the same prompt and verify MCP tool call sequence.

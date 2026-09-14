@@ -3,7 +3,7 @@
     "ic-offline-reference-mcp": {
       "command": "python",
       "args": [
-        "/home/runner/work/Try-GitHub-Copilot/Try-GitHub-Copilot/copilot_extensibility_demo/mcp_server/server.py"
+        "${workspaceFolder}/copilot_extensibility_demo/mcp_server/server.py"
       ],
       "env": {
         "PYTHONUNBUFFERED": "1"

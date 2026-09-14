@@ -11,6 +11,7 @@ from typing import Any
 
 BASE_DIR = Path(__file__).resolve().parent
 INDEX_PATH = BASE_DIR / "reference_index.json"
+CORPUS_ROOT = (BASE_DIR / ".." / "reference_corpus").resolve()
 
 
 def _load_index() -> list[dict[str, Any]]:
@@ -19,7 +20,12 @@ def _load_index() -> list[dict[str, Any]]:
 
 
 def _resolve_doc_path(relative_path: str) -> Path:
-    return (BASE_DIR / relative_path).resolve()
+    candidate = (BASE_DIR / relative_path).resolve()
+    try:
+        candidate.relative_to(CORPUS_ROOT)
+    except ValueError as exc:
+        raise ValueError("Reference path escapes allowed corpus root") from exc
+    return candidate
 
 
 def _read_doc(relative_path: str) -> str:

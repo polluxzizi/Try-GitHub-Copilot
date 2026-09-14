@@ -8,14 +8,14 @@ This MCP server runs fully offline and exposes tools that retrieve local hardwar
 - `get_manual`
 - `build_context_packet`
 
-## Run
+## Run (from repository root)
 ```bash
-python /home/runner/work/Try-GitHub-Copilot/Try-GitHub-Copilot/copilot_extensibility_demo/mcp_server/server.py
+python copilot_extensibility_demo/mcp_server/server.py
 ```
 
-## Smoke Test
+## Smoke Test (from repository root)
 ```bash
-python /home/runner/work/Try-GitHub-Copilot/Try-GitHub-Copilot/copilot_extensibility_demo/mcp_server/smoke_test.py
+python copilot_extensibility_demo/mcp_server/smoke_test.py
 ```
 
 ## Security Posture (Air-Gapped)
